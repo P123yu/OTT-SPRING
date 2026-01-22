@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: OTT
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: piyushsinghlkr2002@gmail.com
+    password: kcqf rsyy xgyz vqvg
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ott_db
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: postgres
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
